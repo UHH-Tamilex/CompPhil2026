@@ -155,7 +155,7 @@ Volterra, Virginia. 2014. "Chi ha paura della lingua dei segni?" _Psicologia cli
 
 ## Week 6 | 16 November (via Zoom) | Tokenization II: Do we even need grammar?
 
-In recent years, more complex methods of tokenization have been employed for doing work such as large-scale comparison of documents, and notably, training large language models. We will look at some of these methods, such as ngrams (originally termed "shingles") and byte-pair encoding, which was initially developed for data compression. Along the way, we will reflect on how well compression represents how we understand and cognize the world. We will return to ngrams and compression, in a more practical sense, in week 11.
+In recent years, more complex methods of tokenization have been employed for doing work such as large-scale comparison of documents, and notably, training large language models. We will look at some of these methods, such as ngrams (originally termed "shingles") and byte-pair encoding, which was initially developed for data compression. Along the way, we will reflect on how well compression represents how we understand and cognize the world. We will return to ngrams and compression, in a more practical sense, in week 10.
 
 **Keywords**: byte-pair encoding, ngram, normalization, resemblance
 
@@ -192,6 +192,8 @@ The problem of comparing two texts is known as the pairwise alignment problem. I
 
 ### Bibliography
 
+Flouri, Tomáš, et al. 2015. "Are all global alignment algorithms correct?" bioRxiv. [doi:10.1101/031500](https://doi.org/10.1101/031500)
+
 Gotoh Osamu. 1982. "An Improved Algorithm for Matching Biological Sequences." *Journal of Molecular Biology* 162: 705–708.
 
 Groot Koerkamp, Ragnar. 2025. "Optimal Throughput Bioinformatics." PhD Thesis, ETH Zurich. [doi:10.3929/ethz-c-000783091](https://doi.org/10.3929/ethz-c-000783091)
@@ -211,12 +213,23 @@ Most texts that we work on are present in more than two manuscripts, so we will 
 
 ### Bibliography
 
-Cilibrasi, Rudi & Paul M. B. Vitányi. 2005. "Clustering by Compression." *IEEE Transactions on Information Theory* 51(4): 1523–1545. [arxiv:cs/0312044](https://arxiv.org/abs/cs/0312044)
+Aaronson, Scott. 2012. "Why Philosophers Should Care about Computational Complexity." In Copeland, B. Jack et al., eds., _Computability: Turing, Gödel, Church, and Beyond._ Cambridge, Mass: MIT Press. [arxiv:1108.1791](https://arxiv.org/abs/1108.1791)
 
-Gusfield, Dan. 1997. "Multiple String Comparison — The Holy Grail." In *Algorithms on Strings, Trees, and Sequences*. Cambridge: Cambridge University Press. 332–369.
+Becker, Felix, & Mario Stanke. 2024. "learnMSA2: deep protein multiple alignments with large language and hidden Markov models." _Bioinformatics_ 40: ii79-ii86. [doi:10.1093/bioinformatics/btae381](https://doi.org/10.1093/bioinformatics/btae381)
+
+Bonizzoni, Paola, & Gianluca Della Vedova. 2001. "The complexity of multiple sequence alignment with SP-score that is a metric." _Theoretical Computer Science_ 259: 63–79. [doi:10.1016/S0304-3975(99)00324-2](https://doi.org/10.1016/S0304-3975(99)00324-2)
+
+Edgar, Robert C. 2004. "MUSCLE: multiple sequence alignment with high accuracy and high throughput." _Nucleic Acids Research_ 32(5): 1792–1797. [doi:10.1093/nar/gkh340](https://doi.org/10.1093/nar/gkh340)
+
+Gusfield, Dan. 1997. "Multiple String Comparison — The Holy Grail." In *Algorithms on Strings, Trees, and Sequences.* Cambridge: Cambridge University Press. 332–369.
+
+Henikoff, Steven & Jorja G. Henikoff. 1992. "Amino acid substitution matrices from protein blocks." _Proceedings of the National Academy of Sciences of the United States of America_ 89(22): 10915–10919. [doi:10.1073/pnas.89.22.10915](https://doi.org/10.1073/pnas.89.22.10915)
+
+Impagliazzo, Russell. 1995. "A personal view of average-case complexity." _Proceedings of Structure in Complexity Theory. Tenth Annual IEEE Conference,_ 134–147. 
+
+Thompson, Julie D. et al. 1994. "CLUSTAL W: improving the sensitivity of progressive multiple sequence alignment through sequence weighting, position-specific gap penalties and weight matrix choice." _Nucleic Acids Research_ 22(22): 4573–4680. [doi:10.1093/nar/22.22.4673](https://doi.org/10.1093/nar/22.22.4673)
 
 Wang Lusheng & Jiang Tao. 1994. "On the complexity of multiple sequence alignment." *Journal of Computational Biology* 1(4): 337–348. 
-
 
 ## Week 9 | 7 December | Comparing texts: critical apparatus
 
@@ -248,6 +261,8 @@ Brewer, Cynthia. 2016. *Designing Better Maps.* Second edition. Redlands, CA: Es
 
 European Union. 2023. "Data Visualization Guide."  *European Data.* [data.europa.eu/apps/data-visualisation-guide](https://data.europa.eu/apps/data-visualisation-guide/)
 
+Inoue, Yuta et al. 2026. "Four-Coloring Planar Graphs in Linear Time." _arXiv._ [arXiv:2610.39753](https://arxiv.org/abs/2610.39753)
+
 Kangas, Brian D. 2012. "Not Waving but Drowning: A Review of Tufte's *The Cognitive Style of Powerpoint.*" *International Journal of Teaching and Learning in Higher Education* 24(3): 412–423. [files.eric.ed.gov/fulltext/EJ1000695.pdf](https://files.eric.ed.gov/fulltext/EJ1000695.pdf)
 
 Tufte, Edward R. 2007. *The Visual Display of Quantitative Information.* Second edition. Cheshire, CT: Graphics Press.
@@ -262,6 +277,8 @@ Philologists call it a stemma codicum, and biologists call it a phylogenetic tre
 ### Bibliography
 
 Baldauf, Sandra L. 2003. "Phylogeny for the faint of heart: a tutorial." *Trends in Genetics* 19(6): 345–351. [researchgate.net/publication/10712132_Phylogeny_for_the_faint_of_heart_A_tutorial](https://researchgate.net/publication/10712132_Phylogeny_for_the_faint_of_heart_A_tutorial)
+
+Cilibrasi, Rudi & Paul M. B. Vitányi. 2005. "Clustering by Compression." *IEEE Transactions on Information Theory* 51(4): 1523–1545. [arxiv:cs/0312044](https://arxiv.org/abs/cs/0312044)
 
 Huson, Daniel H. & Bryant, David. 2006. "Application of Phylogenetic Networks in Evolutionary Studies." Molecular Biology and Evolution 23(2): 254–267. [academic.oup.com/mbe/article/23/2/254/1118872](https://academic.oup.com/mbe/article/23/2/254/1118872)
 

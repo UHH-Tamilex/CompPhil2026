@@ -90,7 +90,7 @@
   <text corresp="#T6" xml:lang="ta">
     <body>
       <pb n="[1]r" facs="4"/>
-      <lg>
+      <lg xml:id="Tiv-kappu3">
         <l><lb/><gap reason="lost"/>ntimukat tentaic cataṅkaip patampōtti -</l>
         <l>cintai viḷakkān tivākarattil - vanta</l>
         <l>tokutiyoru <unclear>ta</unclear>ṉireṇṭuñ cōrā malnērē -</l>

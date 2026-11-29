@@ -88,7 +88,7 @@
   <text corresp="#I2" xml:lang="ta">
     <body>
       <pb n="[1]r" facs="5"/>
-      <lg>
+      <lg xml:id="Tiv-kappu3">
         <l><lb/>tantimukat tentaic cataṅ<unclear>kaip patam</unclear>pōṟṟic</l>
         <l>cintai viḷakkān tivākarattuḷ <space/> vanta</l>
         <l><lb/>tokutiyoru paṉṉi<unclear>ra</unclear>ṇṭuñ cōrā maṉērē</l>

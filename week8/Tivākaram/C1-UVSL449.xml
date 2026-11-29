@@ -69,16 +69,16 @@
   <text corresp="#C1" xml:lang="ta">
     <body>
       <pb n="1r" facs="2"/>
-      <lg>
+      <lg xml:id="Tiv-kappu1">
         <l>eṇṇiya veṇṇiya veytupa kaṇṇutaṟ</l>
         <l>pavaḷa mālvarai payanta</l>
         <l>kavaḷa yāṉaiyiṉ kaḻalpaṇi vōrē <g ref="#pcs"/></l>
       </lg>
-      <lg>
+      <lg xml:id="Tiv-kappu2">
         <l>tavaḷat tāmarait tātār kōyil</l>
         <l><lb/>vaṉaip poṟṟutu maruntamiḻ kuṟittē - <g ref="#pcs"/></l>
       </lg>
-      <lg>
+      <lg xml:id="Tiv-kappu4">
         <l>āyakalaikaḷ aṟupattu nāṉkiṉaiyumē</l>
         <l>vuṇarvikku meṉṉamai tūya</l>
         <l>vuruppaḷiṅku pōlvāḷeṉ ṉu<lb/>ḷḷat tiṉuḷḷē</l>

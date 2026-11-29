@@ -90,13 +90,13 @@
   <text corresp="#C2" xml:lang="ta">
     <body>
       <pb n="[0]v" facs="3"/>
-      <lg>
+      <lg xml:id="Tiv-kappu3">
         <l><lb/><gap reason="lost"/> cataṅkaip patampōṟṟic</l>
         <l>cintai viḷakkān tivākarattiṉ - vanta -</l>
         <l>tokutiyoru paṉṉiraṇṭuñ cōrā maṉē<lb/><gap reason="lost"/></l>
         <l><gap reason="lost"/><unclear>mē</unclear> paṟṟu <g ref="#pcs"/></l>
       </lg>
-      <lg>
+      <lg xml:id="Tiv-kappu2">
         <l>tavaḷat tāmarai tātār kōyil</l>
         <l>vaṉaippoṟṟutu maruntamiḻ kuṟittē <g ref="#pcs"/></l>
       </lg>

@@ -55,7 +55,7 @@
                      <layout columns="3">Layout in columns for U4.</layout></layoutDesc>
                   </objectDesc><handDesc>
                      
-                  <handNote synch="#U4 #U5" scope="major" script="tamil" medium="incised soot"/></handDesc><additions><desc synch="#CoverFront" type="shelfmark" subtype="cover front">BnF shelfmark sticker: <quote>INDIEN 236</quote> (<locus facs="2">front cover, recto</locus>).</desc><desc synch="#U1" corresp="#T1" type="shelfmark" subtype="right"><quote>N° 6</quote> in black ink (<locus facs="14">f[1]r</locus>).</desc><desc synch="#U4" type="intertitle" subtype="marginal left">Left-marginal intertitles. See selection below.</desc><desc synch="#U5" type="intertitle" subtype="marginal left">Left-marginal intertitles. See selection below.</desc></additions><bindingDesc>
+                  <handNote synch="#U4 #U5" scope="major" script="tamil" medium="incised soot"/></handDesc><additions><desc synch="#CoverFront" type="shelfmark" subtype="cover front">BnF shelfmark sticker: <quote>INDIEN 236</quote> (<locus facs="2">front cover, recto</locus>).</desc><desc synch="#U1" corresp="#P2" type="shelfmark" subtype="right"><quote>N° 6</quote> in black ink (<locus facs="14">f[1]r</locus>).</desc><desc synch="#U4" type="intertitle" subtype="marginal left">Left-marginal intertitles. See selection below.</desc><desc synch="#U5" type="intertitle" subtype="marginal left">Left-marginal intertitles. See selection below.</desc></additions><bindingDesc>
                      <binding>
                         <p><material cert="medium">Pinewood</material> covers apparently fabricated in the BnF. 390 x 25 mm.</p>
                      <decoNote type="stringhole"><measure unit="stringhole" quantity="2"/></decoNote></binding>
@@ -87,8 +87,8 @@
   <text synch="#U5" corresp="#P2" xml:lang="ta">
     <body>
       <pb facs="11" n="1r"/>
-      <lg>
-        <l>tavaḷat tāmarai tātā kōvil</l>
+      <lg xml:id="Tiv-kappu2">
+        <l><lb/>tavaḷat tāmarai tātā kōvil</l>
         <l>avaḷaip pōttum aruntamiḻk kuṟittē <g ref="#pcs"/></l>
       </lg>
       <lg>
@@ -102,11 +102,13 @@
         <l>muṟakkuṭai nikaḻat tamiṉṉum puṇṭi</l>
         <l>nīḻal vīttirunta vaṉaivar <lb/>maṉṉiya</l>
         <l>nikaṇṭu cūḻāmaṇi yeṉaveṇtu colaveṉa</l>
-        <l>yiṉṉilan taṉṉila mikkora yāvaru miruntu kēḷ<sic>mī</sic>ṉ <g ref="pcs"/> 1 <g ref="$pcs"/></l>
+        <l>yiṉṉilan taṉṉila mikkora yāvaru miruntu kēḷ<sic>mī</sic>ṉ <g ref="#pcs"/> 1 <g ref="#pcs"/></l>
       </lg>
       <lg>
-        <l>colloṭu poruḷuṇarntoṉ cotiṭanīti valavoṉ</l>
-        <l>nallaṟivāḷaṇaṅkoṉ naṟuṅkoṉṟa...</l>
+        <l><lb/>colloṭu poruḷuṇarntoṉ cotiṭanīti valavoṉ</l>
+        <l>nallaṟivā ḷaṇaṅkoṉ naṟuṅkoṉṟa ñāṉamūṟti</l>
+        <l>palluyir<lb/>kkoru tāyākum paramaṉmāmuṉi vaṉameyinūl</l>
+        <l>valluṇar vallork kellāmvarai varaittaṟaiyil vantu <g ref="#pcs"/> 1 <g ref="#pcs"/></l>
       </lg>
     </body>
   </text></TEI>

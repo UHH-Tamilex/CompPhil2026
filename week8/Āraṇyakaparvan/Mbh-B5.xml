@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="tei-to-html.xsl" ?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <script src="../lib/js/xslt-polyfill.min.js" xmlns="http://www.w3.org/1999/xhtml"></script>
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title><title xml:lang="sa">Mahābhārata Āraṇyakaparvan</title></title>
+            
+         <editor><persName>Charles Li</persName><orgName>Universität Hamburg</orgName></editor></titleStmt>
+         <publicationStmt>
+            <publisher>TST Project</publisher>
+            <date>2026</date>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <repository>
+                     <orgName>Bibliothèque nationale de France</orgName>
+                  </repository>
+                  <idno type="shelfmark">Sanscrit 347</idno>
+                  <idno type="shelfmark">Sanscrit Bengali 214</idno>
+                  <idno type="alternate"/>
+                  <idno type="URI">http://archivesetmanuscrits.bnf.fr/ark:/12148/cc971134/ca19861874</idno>
+               </msIdentifier>
+               <msContents class="#STM">
+            <summary>A manuscript of the <title xml:lang="sa">Āraṇyakaparvan</title>. Although it is laid out in tripāṭha format, there is no commentary.</summary>
+                  
+               <msItem xml:id="Mbh-B5" defective="false"><title xml:lang="sa">Mahābhārata</title><textLang mainLang="san"/></msItem></msContents>
+               <physDesc>
+                  
+                  
+                  
+                  
+                  
+               <objectDesc form="pothi" rend="manuscript">
+                     <supportDesc material="paper handmade">
+                        
+                        
+                        
+                        
+                        
+                     <support>
+                           
+                        </support><extent>
+                           <measure unit="folio" quantity="525"/>
+                           <dimensions type="object" unit="mm">
+                              
+                              
+                           </dimensions>
+                           <dimensions type="leaf" unit="mm">
+                              <width quantity="380"/>
+                              <height quantity="155"/>
+                           </dimensions>
+                           <dimensions type="written" unit="mm">
+                              
+                              
+                           </dimensions>
+                        </extent></supportDesc>
+                     <layoutDesc>
+                        
+                <layout/></layoutDesc>
+                  </objectDesc><handDesc><handNote scope="sole" script="bengali" medium="ink black"><desc>Modern.</desc></handNote></handDesc><additions>
+                  </additions><bindingDesc>
+                     <binding>
+                        
+                        <decoNote type="stringhole">
+                           <measure unit="stringhole"/>
+                        </decoNote>
+                    </binding>
+                  </bindingDesc></physDesc>
+               <history>
+                  
+                  
+                  
+               <origin>
+                     <origDate calendar="gregorian"/>
+                     
+                  </origin></history>
+               <additional>
+                  <listBibl>
+                     
+                  </listBibl>
+               </additional>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc><p>IAST transliteration.</p></encodingDesc>
+   <revisionDesc/></teiHeader>
+    <facsimile><graphic url="https://gallica.bnf.fr/iiif/ark:/12148/btv1b10083235d/manifest.json" facs="193"/></facsimile>
+  <text corresp="#Mbh-B5" xml:lang="sa">
+    <body>
+    <milestone n="125r" facs="193" unit="folio"/>
+    <lg xml:id="Mbh130.17">
+        <l><lb n="9"/><gap reason="ellipsis"/>jalāñ copajalāñ caiva yamunām abhito nadīṃ |</l>
+        <l>uśīnaro vai yatreṣṭvā vāsavād atyaricyata |</l>
+    </lg>
+    <lg xml:id="Mbh130.18">
+        <l>tāṃ devasami<lb n="10"/>tiṃ tasya vāsavaś ca viśām pate |</l>
+      <l>abhyagacchan nṛpavaraṃ jñātum agniś ca bhārata |</l>
+    </lg>
+    <lg xml:id="Mbh130.19">
+        <l>jijñāsamānau varadau mahātmānam uśīnaraṃ |</l>
+        <l>indraḥ śyenaḥ kapoto gnir bhūtvā yajñe bhijagmatuḥ |</l>
+    </lg>
+    <lg xml:id="Mbh130.20">
+        <l>ūruṃ rājñaḥ <pb n="125v" facs="194"/><lb n="1"/>samāsādya kapotaḥ śyenajād bhayāt__ |</l>
+        <l>śaraṇārthī tadā rājan nililye bhayapīḍitaḥ || ❈ ||</l>
+  </lg>
+      <p>iti mahābhārate āraṇyake parvvaṇi śyenakapotīye || 131 ||</p>
+
+      <p>śyena uvāca ||</p>
+  <lg xml:id="Mbh131.1ab">
+        <l>dharmmātmānaṃ tv āhur ekaṃ sarvve <lb n="2"/>rājan mahīkṣitaḥ |</l> 
+  </lg>
+  <lg xml:id="Mbh131.1cd">
+    <l>sa vai dharmmaviruddhaṃ tvaṃ kasmāt__ karmma cikīrṣasi |</l>
+  </lg>
+  <lg xml:id="Mbh131.2">
+        <l>vihitaṃ bhakṣaṇaṃ rājan_ pīḍyamānasya me kṣudhā |</l>
+        <l>mā rakṣīr ddharmmalobhena dharmmam ut__sṛṣṭavān asi ||</l>
+  </lg>
+      <p>rājovāca ||</p>
+  <lg xml:id="Mbh131.3">
+        <l>saṃtrastarūpas trāṇārthī <lb n="3"/>tvatto bhīto mahādvija |</l>
+        <l>mat_sakāśam anuprāptaḥ prāṇagṛdhnur ayaṃ dvijaḥ |</l>
+   </lg>
+   <lg xml:id="Mbh131.4ab">
+    <l>evabh abhyāgatasyaiha kapotasyābhayārthinaḥ |</l>
+   </lg>
+   <lg xml:id="Mbh131.4cd">
+    <l>atra dāne paraṃ dharmmaṃ kathaṃ śyena na paśyasi |</l>
+    </lg>
+  <lg xml:id="Mbh131.5ab">
+    <l>praspandamānaḥ saṃbhrāntaḥ kapotaḥ <lb n="4"/>śyena jāyate |</l>
+  </lg>
+  <lg xml:id="Mbh131.5cd">
+    <l>mat__sakāśaṃ jīvitārthī tasya tyāgo vigarhitaḥ |</l>
+  </lg>
+  <lg xml:id="Mbh131.5bis">
+      <l>yo hi kaści dvijān hanyād gāṃ vā lokasya mātaraṃ |</l>
+      <l>śaraṇāgatañ ca tyajati tulyaṃ teṣāṃ hi pātakaṃ ||</l>
+  </lg>
+      <p>śyena uvāca ||</p>
+  <lg xml:id="Mbh131.6">
+        <l>āhārāt__ sarvva<lb n="5"/>bhūtāni saṃbhavanti mahīpate |</l>
+        <l>āhāreṇa vivarddhante tena jīvanti jantavaḥ |</l>
+  </lg>
+  <lg xml:id="Mbh131.7ab">
+    <l>śakyate dustyaje py arthe cirarātrāya jīvituṃ</l>
+  </lg>
+   <lg xml:id="Mbh131.cd">
+    <l>na tu bhojanam ut__sṛjya śakyaṃ varttayituṃ ciraṃ |</l>
+  </lg>
+  <lg xml:id="Mbh131.8">
+        <l>bhakṣyād viyojitasyādya <lb n="6"/>mama prāṇā viśām pate |</l>
+        <l>visṛjya kāyam eṣyanti panthānam akuto bhayaṃ |</l>
+  </lg>
+  <lg xml:id="Mbh131.9">
+      <l>pramṛte mayi dharmmātmana putradāraṃ vinaṅkṣyati |</l>
+        <l>rakṣyāmāṇaḥ kapotaṃ tvaṃ bahūna prāṇān na rakṣasi |</l>
+  </lg>
+  <lg xml:id="Mbh131.10">
+        <l>dharmmo yo bādhate dharmmaṃ <lb n="7"/>na sa dharmmaḥ kudharmma tat__ |</l>
+        <l>avirodhāt tu yo dharmmaḥ sa dharmmaḥ satyavikrama |</l>
+  </lg>
+  <lg xml:id="Mbh131.11ab">
+        <l>virodhiṣu mahīpāla niścitya gurulāghavaṃ |</l>
+  </lg>
+      <lg xml:id="Mbh131.11cd">
+      <l>na bādhi vidyate yatra taṃ dharmmaṃ samudācaret__ |</l>
+  </lg>
+      <lg xml:id="Mbh131.12ab">
+        <l>gurulāghavam ājñāya dharmmādharmma<lb n="8"/>viniścaye |</l>
+  </lg>
+      <lg xml:id="Mbh131.12cd">
+        <l>yato bhūyāṃs tato rājana kuru dharmmaniścayaṃ ||</l>
+  </lg>
+           <p>rājovāca ||</p>
+  <lg xml:id="Mbh131.13">
+    <l>bahukalyāṇasaṃyuktaṃ bhāṣase vihagottama |</l>
+    <l>sa parṇṇaḥ pakṣirāṭ_ kiṃ tvaṃ dharmmajñaś cāsya saṃśayaṃ |</l>
+  </lg>
+  <lg xml:id="Mbh131.13gh">
+    <l>tathā hi dharmmasaṃyuktaṃ bahu citrañ ca <lb n="9"/>bhāṣase |</l>
+   </lg>
+   <lg xml:id="Mbh131.14ab">
+    <l>na te sty aviditaṃ kiñcid iti tvāṃ lakṣayāmy ahaṃ |</l>
+  </lg>
+   <lg xml:id="Mbh131.14cd">
+    <l>śaraṇaiṣiparityāgaṃ kathaṃ sādhv iti manyase |</l>
+  </lg>
+  <lg xml:id="Mbh131.15">
+	<l>āhārārthaṃ samāraṃbhas tava cāyaṃ vihaṅgama |</l>
+        <l>śakyaś cāpy anyathā karttuṃ āhāro 'bhyadhikas tvayā |</l>
+  </lg>
+  <lg xml:id="Mbh131.16">
+        <l><lb n="10"/>govṛṣo vā varāho vā mṛgo vā mahiṣo pi vā |</l>
+        <l>tvadartham adya kriyatāṃ yad vānyad iha kāṅkṣasi ||</l>
+  </lg>
+   <p>śyena uvaca ||</p>
+   <lg xml:id="Mbh131.17">
+        <l>na varāhaṃ na cokṣāṇaṃ na mṛgāna vividhāṃs tathā |</l>
+        <l>bhakṣayāmi mahārāja kiṃ mamānye na kenacit__ |</l>
+   </lg>
+   <lg xml:id="Mbh131.18">
+        <l><pb n="126r" facs="194"/><lb n="1"/>yas tu me daivavihito bhakṣyaḥ kṣatriyapuṅgava |</l>
+      <l>tam ut__sṛja mahīpāla kapotam imam eva me |</l>
+  </lg>
+  <lg xml:id="Mbh131.19">
+    <l>śyenaḥ kapotān attīti sthitir eṣā sanātanī |</l>
+        <l>mā rājan_ sāram ajñātvā kadalīskandham āsaja ||</l>
+  </lg>
+      <p>rājovāca ||</p>
+  <lg xml:id="Mbh131.19bis">
+        <l><lb n="2"/>rāṣṭraṃ sivīnām ṛddhaṃ vai dadāmi tava khecara |</l>
+  </lg>
+  <lg xml:id="Mbh131.20">
+        <l>yaṃ ca kāmayase kāmaṃ śyena sarvvaṃ dadāni te |</l>
+        <l>vinemaṃ pakṣiṇaṃ śyena śaraṇārthinam āgataṃ |</l>
+  </lg>
+  <lg xml:id="Mbh131.21">
+        <l>yenemaṃ varjjayethās tvaṃ karmmaṇā pakṣisattama |</l>
+        <l>tadācakṣva kari<lb n="3"/>ṣyāmi na hi dāsye kapotakaṃ ||</l>
+  </lg>
+      <p>śena uvāca ||</p>
+  <lg xml:id="Mbh131.22">
+        <l>uśīnara kapote te yadi sneho narādhipa |</l>
+        <l>ātmano māṃsam ut__kṛtya kapotaṃ tulayā dhṛtaṃ |</l>
+  </lg>
+  <lg xml:id="Mbh131.23">
+        <l>yadā samaṃ kapotena tava māṃśaṃ nṛpottama |</l>
+        <l>tadā deyan tu ta<lb n="4"/>n ma<unclear>hyaṃ</unclear> sā me tuṣṭir bhaviṣyati ||</l>
+   </lg>
+      <p>rājovāca ||</p>
+   <lg xml:id="Mbh131.24">
+     <l>anugraham imaṃ manye śyena yan mābhibhāṣase |</l>
+        <l>tasmāt te dya pradāsyāmi svamāṃsaṃ tulayā dhṛtaṃ ||</l>
+   </lg>
+      <p>lomaśaḥ uvāca ||</p>
+   <lg xml:id="Mbh131.25">
+        <l>ut__kṛtya sa svayaṃ māṃsaṃ rājā paramadharmma<lb n="5"/>vit__ |</l>
+        <l>tulayāmāsa kaunteya kapotena samaṃ vibho |</l>
+  </lg>
+  <lg xml:id="Mbh131.26">
+        <l>dhriyamāṇaḥ kapotam tu māṃsenātyatiricyate |</l>
+    <l>punaś cot__kṛtya māṃsāni rājā prādād uśīnaraḥ |</l>
+  </lg>
+  <lg xml:id="Mbh131.27">
+        <l>na vidyate yadā māṃsaṃ kapotena samaṃ dhṛtaṃ |</l>
+        <l><lb n="6"/>tata ut__kṛttamāṃso sāv āruroha svayaṃ tulāṃ ||</l>
+  </lg>
+      <p>śyena uvāca ||</p>
+  <lg xml:id="Mbh131.28">
+        <l>indro ham asmi dharmmajña kapoto havyavāḍ ayaṃ |</l>
+        <l>jijñāsamānau dharmme tvāṃ yajñavāṭam upāgatau |</l>
+  </lg>
+  <lg xml:id="Mbh131.29">
+        <l>yat te māṃsāni gātrebhya ut__<lb n="7"/>kṛtyāni viśām pate |</l>
+        <l>eṣā te śāśvatī kīrttir llokān abhibhaviṣyati |</l>
+  </lg>
+  <lg xml:id="Mbh131.30">
+        <l>yāval loke manuṣyās tvāṃ kathayiṣyanti pārthiva |</l>
+        <l>tāvat__ kīrttiś ca lokāś ca sthāsyanti tava śāśvatāḥ |</l>
+      </lg>
+  <lg xml:id="Mbh131.30bis">
+        <l>ity evam uktvā rājāna<lb n="8"/>m <sic>āru<subst>h<del>o</del><add rend="implied">a</add></subst></sic> divaṃ punaḥ |</l>
+        <l>uśīnaro pi dharmmātmā dharmmeṇāvṛtya rodasī |</l>
+        <l>vibhrājamāno vapuṣā āruroha tripiṣṭapaṃ |</l>
+      </lg>
+  <lg xml:id="Mbh131.31">
+        <l>tad etat__ sadanaṃ rājan rājñas tasya mahātmanaḥ |</l>
+        <l>paśyasvaitan maya sārddhaṃ puṇyaṃ pāpa<lb n="9"/>pramocanaṃ |</l>
+  </lg>
+      <lg xml:id="Mbh131.32">
+        <l>tatra vai satataṃ devā mu<subst>n<del>u</del><add rend="implied">a</add></subst>yaś ca sanātanāḥ |</l>
+        <l>dṛśyante brāhmaṇai rājana puṇyavadbhir mmahātmabhiḥ || ❈ ||</l>
+      </lg>
+      <p>| iti mahābhārate āraṇyake parvvaṇi śyenakapotīyaṃ samāptaṃ || 132 ||</p>
+    </body>
+  </text>
+</TEI>

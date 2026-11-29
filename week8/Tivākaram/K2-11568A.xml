@@ -68,16 +68,16 @@
   <text corresp="#K2" xml:lang="ta">
     <body>
       <pb n="1r"/>
-      <lg>
+      <lg xml:id="Tiv-kappu1">
         <l>eṇṇiya veṇṇiya yeytuvak kaṉṉuta<unclear>ṟ</unclear></l>
         <l>pavaḻa mālvarai payaṉṟa</l>
         <l>kavaḻa yāṉaiyiṉ kaḷapaṇi <unclear>vōrē</unclear></l>
       </lg>
-      <lg>
+      <lg xml:id="Tiv-kappu2">
         <l><lb/>tavaḷa tāmarai tātā kōvil</l>
         <l>yavaṉaip <unclear>poṟṟu</unclear> maruntamiḷk kuṟittē</l>
       </lg>
-      <lg>
+      <lg xml:id="Tiv-kappu3">
         <l>tantimuka tante cataṅkaip patampōṟṟi</l>
         <l><lb/>cintai <unclear>viḷakkām</unclear> tivākarattil vanta</l>
         <l>tokutiyoru paṉṉiraṇṭu cō<unclear>ṟā</unclear>mal nērē</l>

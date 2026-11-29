@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="tei-to-html.xsl" ?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <script src="../lib/js/xslt-polyfill.min.js" xmlns="http://www.w3.org/1999/xhtml"></script>
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Bible. A.T. Apocryphes. Le Livre des Jubilés</title>
+            
+         <editor role="transcriber"><persName>Charles Li</persName><orgName>Universität Hamburg</orgName></editor></titleStmt>
+         <publicationStmt>
+            <publisher>Tamilex</publisher>
+            <date>2026</date>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <repository>
+                     <orgName>Bibliothèque nationale de France. Département des Manuscrits</orgName>
+                  </repository>
+                  <idno type="shelfmark">Étiopien 51</idno>
+                  <idno type="alternate"/>
+               <idno type="URI">https://archivesetmanuscrits.bnf.fr/ark:/12148/cc105487s</idno></msIdentifier>
+               <msContents class="#STM">
+                  <summary>Manuscript 9(F) in VEd.</summary>
+                  
+               <msItem xml:id="BnF51" defective="false"><title xml:lang="gez">መጽሐፈ ኩፋሌ</title><textLang mainLang="gez"/></msItem></msContents>
+               <physDesc>
+                  
+                  
+                  
+                  
+                  
+               <objectDesc form="codex" rend="manuscript">
+                     <supportDesc material="paper">
+                        
+                        
+                        
+                        
+                        
+                     <support>
+                           
+                        </support><extent>
+                           <measure unit="folio" quantity="110"/>
+                           <dimensions type="object" unit="mm">
+                              
+                              
+                           </dimensions>
+                           <dimensions type="leaf" unit="mm">
+                              
+                              
+                           </dimensions>
+                           <dimensions type="written" unit="mm">
+                              
+                              
+                           </dimensions>
+                        </extent></supportDesc>
+                     <layoutDesc>
+                        
+                     </layoutDesc>
+                  </objectDesc><handDesc/><typeDesc><typeNote scope="sole" script="ge'ez" medium="ink black"/></typeDesc><additions>
+                  </additions><bindingDesc>
+                     <binding>
+                        <p>Hardcover.</p>
+                        <decoNote type="stringhole">
+                           <measure unit="stringhole"/>
+                        </decoNote>
+                    </binding>
+                  </bindingDesc></physDesc>
+               <history>
+                  
+                  
+                  
+               <origin>
+                     <origDate calendar="gregorian"/>
+                     
+                  </origin></history>
+               <additional>
+                  <listBibl>
+                     
+                  <bibl>Dillmann, Augustus. 1859. <title xml:lang="la">Liber Jubilaeorum qui idem a Graecis Η ΛΕΠΤΗ ΓΕΝΕΣΙΣ inscribitur.</title> Londini: Williams et Norgate.</bibl></listBibl>
+               </additional>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc><p>Ge'ez script.</p></encodingDesc>
+      
+   <revisionDesc/></teiHeader>
+   <facsimile>
+   <graphic url="https://gallica.bnf.fr/iiif/ark:/12148/btv1b100933588/manifest.json" facs="4"/></facsimile>
+<text corresp="#BnF51" xml:lang="gez"><body>
+  <p xml:id="Jub0">
+     <pb facs="4" n="2r"/>
+     <cb n="1"/>
+    <lb/>ዝንቱ፡ ነገረ፡ ኩ
+    <lb break="no"/>ፋሌ፡ መዋዕል፡ ለ
+    <lb break="no"/>ሕግ፡ ወለስምዕ
+    <lb/>ለግብረ፡ ዓመታት
+    <lb/>ለተሰብዖቶሙ
+    <lb/>ለኢየቤላስቲሆ
+    <lb break="no"/>ሙ፡ ውስተ፡ ኵሉ
+    <lb/>ዓመታተ፡ ዓለም፡
+    <lb/>በከመ፡ ተናገሮ፡
+    <lb/>እግዚአ፡ ለሙሴ፡
+    <lb/>በደብረ፡ ሲና፡ አ
+    <lb break="no"/>መ፡ ዐርገ፡ ይንሣ
+    <lb break="no"/>እ፡ <unclear>ቄ፡</unclear> ጽላተ፡ ዘሕ
+    <lb break="no"/>ግ፡ ወዘትእዛዝ፡
+    <lb/>በቃለ፡ እግዚአብ
+    <lb break="no"/>ሔር፡ በከመ፡ ይቤ
+    <lb break="no"/><unclear>ለ</unclear>፡ ዕረግ፡ ውስተ፡
+    <lb/>ርእሰ፡ ደብር።
+  </p>
+    </body></text></TEI>

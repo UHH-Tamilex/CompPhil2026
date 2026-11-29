@@ -68,7 +68,7 @@
   <text corresp="#G3" xml:lang="ta">
     <body>
       <pb n="1r"/>
-      <lg>
+      <lg xml:id="Tiv-kappu3">
         <l><lb/>tantimukat tantai cataṅkai<unclear>p</unclear> patampōṟṟic</l>
         <l>cintai viḻakkān tivākarattil <lb/>vanta -</l>
         <l>tokutiyoru - paṉireṇṭuñ - cōḷumal nērē</l>

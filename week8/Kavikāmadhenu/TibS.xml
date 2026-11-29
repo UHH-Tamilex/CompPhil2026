@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="tei-to-html.xsl" ?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <script src="./lib/js/xslt-polyfill.min.js" xmlns="http://www.w3.org/1999/xhtml"></script>
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title><title xml:lang="bo">'chi ba med pa'i mdzod kyi rgya cher 'grel pa 'dod 'jo'i ba mo</title></title>
+            
+         <editor><persName>Charles Li</persName><orgName>Universität Hamburg</orgName></editor></titleStmt>
+         <publicationStmt>
+            <authority>self-published</authority>
+            <date>2026</date>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <repository>
+                     <orgName>Buddhist Digital Resource Center</orgName>
+                  </repository>
+                  <idno type="shelfmark">bdr:MW4CZ302668</idno>
+                  <idno type="alternate"/>
+                  <idno type="URI">http://purl.bdrc.io/resource/MW4CZ302668</idno>
+               </msIdentifier>
+               <msContents class="#STM">
+                  <summary>This translation of the <title xml:lang="sa">Kavikāmadhenu</title> was printed as part of the collected works of <persName xml:lang="bo">si tu pan chen</persName>. This print is preserved at the National Library of Mongolia.</summary>
+                  
+               <msItem xml:id="S" defective="false"><title xml:lang="bo">'chi ba med pa'i mdzod kyi rgya cher 'grel pa 'dod 'jo'i ba mo</title><textLang mainLang="bod"/></msItem></msContents>
+               <physDesc>
+                  
+                  
+                  
+                  
+                  
+               <objectDesc form="pothi" rend="xylography">
+                     <supportDesc material="paper">
+                        
+                        
+                        
+                        
+                        
+                     <support>
+                           
+                        </support><extent>
+                           <measure unit="folio" quantity="617"/>
+                           <dimensions type="object" unit="mm">
+                              
+                              
+                           </dimensions>
+                           <dimensions type="leaf" unit="mm">
+                              
+                              
+                           </dimensions>
+                           <dimensions type="written" unit="mm">
+                              
+                              
+                           </dimensions>
+                        </extent></supportDesc>
+                     <layoutDesc>
+                        
+                     </layoutDesc>
+                  </objectDesc><handDesc/><typeDesc><typeNote scope="sole" script="dbucan" medium="ink black"/></typeDesc><additions>
+                  </additions><bindingDesc>
+                     <binding>
+                        
+                        <decoNote type="stringhole">
+                           <measure unit="stringhole"/>
+                        </decoNote>
+                    </binding>
+                  </bindingDesc></physDesc>
+               <history>
+                  
+                  
+                  
+               <origin>
+                     <origDate calendar="gregorian"/>
+                     
+                  </origin></history>
+               <additional>
+                  <listBibl>
+                     
+                  </listBibl>
+               </additional>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc><p>Extended Wylie transliteration.</p></encodingDesc>
+      
+   <revisionDesc/></teiHeader>
+   <facsimile>
+   <graphic url="https://iiifpres.bdrc.io/vo:bdr:I4CZ307310/manifest" facs="243"/></facsimile>
+<text corresp="#S" xml:lang="bo"><body>
+<p xml:id="KkT1.0.1-1" corresp="#Kk1.0.1-1">
+      <pb n="2r" facs="245"/><lb n="3"/><gap reason="ellipsis"/>de nas gzhan la phan pa rjes su ston pas sdig pa zhi ba dang bsod nams phun sum tshogs pa bsgrub pa'i phyir/ kun du bzang po bcom ldan 'das la mchod par brjod pa ni/ gang gi zhes <lb n="4"/>pa la sogs pa ste/ yul gyi dngos po mtha' dag yongs su mkhyen pa ni mkhyen pa'o/ sdug bsngal las yang dag par 'don par bzhed pa ni brtse ba'o/
+de dag gis rgya mtsho dang 'dra bas rgya mtsho ste/ mkhyen pa dang brtse ba'i rgya <lb n="5"/>mtsho de ni sangs rgyas bcom ldan 'das so/
+      /'dir rgya mtsho'i sgra 'di ni gting med pa la sogs pa'i yon tan mtshungs pa'i phyir btags pa'o/ de'i gting med pa nyid la sogs pa'ang mkhyen pa dang brtse bas byas pa'o zhes par byed pa <pb n="2v" facs="246"/><lb n="1"/>can la mang por ro zhes pa'i bsdu ba'o/ bya ba ni ma 'ongs pa'i don nyid kyi phyir dgos pa med do/
+mkhyen pa dang brtse ba dag gis rgya mtsho zhes brjod pas na des byas so zhes shes par bya ste de la ltos pa'i tshig dang 'brel pas yang na drug pa'i bsdu ba'o/ mkhyen pa dang brtse ba dag gis rgya mtsho lta <lb n="2"/>bu ste 'og gzhi'i rgya mtsho chen po'o/
+      /gting med pa ni gzhan gyis mi rtogs pa ste mkhyen brtse pha mtha' yas pa'i phyir zab cing yongs su gcad du med pa'o/ bcom ldan 'das kyi mkhyen pas shes bya'i dkyil 'khor thams cad la khyab cing brtse bas kyang sdug bsngal gyi rgya mtshor bying ba'i 'gro ba <lb n="3"/>skyabs med pa mtha' yas pa la mngon par khyab cing rgyas pa'i phyir su zhig gis de'i mthar thug par bgrod par nus zhes dgongs pa'o/
+      /de ltar gyur pa gang sdig med de 'dod chags la sogs pa'i nyes pa spangs pa'o/ yon tan ni byams pa dang bzod pa dang nye bar zhi ba la sogs pa ste/ gu ṇa <lb n="4"/>bod pa la'o/ /zhes pa ata mtha' can gyi byings tsur sogs kyi lhag ma ste/ de ni tshogs yongs su ma rdzogs pa la bṛta byed pa'i phyir ro/ /legs pa don du gnyer ba rnams kyis 'bod pa ste goms par byed pa'i phyir i las atsa_'o/
+  kyai blo ldan khyed cag rnams kyis de bsten par byos <lb n="5"/>shig ces rtogs par bya'o/
+    </p>
+    <lg xml:id="KkT1.0.1-2" corresp="#Kk1.0.1-2">
+      <l>mi phan par yang phan gyur gang de mkhas pa ste/</l>
+      <l>/mkhas pa gang zhig mi phan pa la bzod bcas min/</l>
+      <l>/khyad par de slad don gyi mchog ni bsgrub pa'i phyir/</l>
+      <l>/brtse dang blo gros pha rol phyin nyid 'tshol bar byed/</l>
+    </lg>
+    <p xml:id="KkT1.0.1-3" corresp="#Kk1.0.1-3">
+      /mchog gi snying rje la sogs pa yon tan rgya che <lb n="6"/>ba nyid kyi phyir gzhan gyi phan bde yang dag par sgrub pa la ngal zhing gtugs pa med pas na mi zad pa'o/ /yang na 'khor ba las legs par brgal ba nyid kyis rga ba dang 'chi ba med pa'i phyir mi zad pa ste bri ba med pa'o/
+    </p>
+    <p xml:id="KkT1.0.1-4" corresp="#Kk1.0.1-4">
+      /rgya mtsho'i gting med pa ni mthil la mi reg pa nyid dang/ skyon med pa'i <pb n="3r" facs="247"/><lb n="1"/><metamark>༅༅།</metamark> <space/> /yon tan ni rin po che'i 'byung gnas la sogs pa dang / mi zad pa ni yongs su gang ba nyid do/
+skye bo'i gtam mtha' dag ni 'bras bu la gzhol ba yin pas gtam gyi 'bras bu nye bar ston pa ni dpal dang bdud rtsi'i ched du'ang zhes pa ste 'tshed pa'i phyir du 'gro ba lta bu de'i don <lb n="2"/>nyid la bzhi pa'o/
+      /dang dang yang gi don can tsa yig dag ni phan tshun kun sdud pa'o/
+      /rgya mtsho ni brtan zhing yangs pa'o zhes lha rnams la rab tu grags so/ /de'i dpal ni dpal mo dang 'chi med ni bdud rtsi ste de'i ched du bsten pa'o/ /mkhyen pa dang brtse ba'i rgya mtsho ni srid pa'i bde ba 'dod pa'i <lb n="3"/>mkhas pa rnams kyis dpal te sde tshan gsum gyi phun sum tshogs pa'i phyir dang thar pa 'dod pa rnams kyis 'chi med de thar pa'i ched du bsten par gyis shig ces pa'o/
+    </p>
+    <p xml:id="KkT1.0.1-5" corresp="#Kk1.0.1-5">
+      /'dir mkhyen pa dang brtse ba'i rgya mtsho la sogs pa rnams kyis thams cad mkhyen pa sems can thams cad la rgyu med par mchog tu <lb n="4"/>mnyen gshin pa'i rang bzhin can bcom ldan 'das bde bar gshegs pa de nyid gsal zhing nye bar mtshon pas na 'di ni rab dngas zhes pa snyan ngag gi yon tan no/
+      /de skad du/ dbyangs can gyi mgul rgyan zhes bya ba'i snyan ngag gi rgyan las/ gang gi don ni rab gsal ba/ /de ni rab tu dang bar brjod/ /<lb n="5"/>dper na/ 
+  </p>
+  <lg xml:id="KkT1.0.1-6" corresp="#Kk1.0.1-6">
+<l>'di shar gyur pas pa d+ma can dang shar ri'i nags tshal gyi/</l>
+      <l>/ma n+dā ra yi me tog gzhon nu'i phreng ba rgya grol zhing/</l>
+    <l>/'gal ba rnams bral ngur pa gnyis gnyis gnyen gyur khros pa yi/</l>
+    <l>/spre'u 'i 'gram pa khros pas dmar ba smag las rnam par 'byed/</l>
+  </lg>
+  <p xml:id="KkT1.0.1-7" corresp="#Kk1.0.1-7">
+      'dir mun pa dang bral bas ngur pa'i <lb n="6"/>mya ngan bsal ba la sogs pas ma brjod kyang nyi ma'i mtshan nyid kyi don gsal bar mtshon pa'o zhes so/ <metamark>༈</metamark> 
+  </p>
+  <p xml:id="KkT1.0.1-8" corresp="#Kk1.0.1-8">
+/tshigs su bcad pa 'di bstan bcos la'ang sbyar te de la smra ba po snyan ngag mkhan la sogs pa la'am/ yang na rig pa'i gnas mtha' dag la shes pa'i sbyin pa sbyin te de'i i zhes pa ni <pb n="3v" facs="248"/><lb n="1"/>dpal te phun sum tshogs pa'o/
+      /shes pa'i sbyin pa phun sum tshogs pa rgyur gyur pa des rgya mtsho dang mtshungs pas bstan bcos ni rgya mtsho ste 'di ni rgyu'i gzugs can gyi rgyan no/ /dper na/ zab pas rgya mtsho zhes pa lta bu'o/ /de'i gting med pa nyid ni ji ltar bshad pa'i yon tan dang ldan pa des <lb n="2"/>mtshungs pa med pa nyid do/
+      /sdug bsngal dang sdig pa dang phongs pa rnams la a ghaṃ zhes mngon par brjod pas skyon med pa'i yon tan ni bde ba'i rgyur gzhung nyung ba nyid dang gsal ba la sogs pa'o/ /bsten pa ni nyan pa dang bsam pa dang 'chad pa la sogs pa'o/ /mi zad pa ni yang dag par rdzogs pa nyid <lb n="3"/>de
+ming gi sgra thams cad kyis gnas skabs kyi'am rab tu gsal bar bya ba'i rtags kun du len par byed do/ /'di ltar las gang yin pa de yang dag par rab tu sbyin par dgongs pa ste/ aṇ dag gal te las yin pa gang de byed pa po'o/ de 'dir 'dod pa na spyod pa'i phyir dang/ thos pa'i phyir yang <lb n="4"/>gnas skabs nyid kyi rgya mtsho'i sgra'i rtags kyis de zhes nges par bstan pa ste ming dang rtags rjes su bstan pa'i sgra ni ma yin no/
+      /dpal ni sde tshan gsum gyi phun sum tshogs pa ste/ ji skad du/ slob dpon byā ḍis/
+  </p>
+  <lg xml:id="KkT1.0.1-9" corresp="#Kk1.0.1-9">
+<l>dpal mo dbyangs can blo dang sde gsum gyi/</l>
+  <l>/phun sum tshogs dang 'byor ba mdzes pa dang/</l>
+      <l>/<lb n="5"/>'tshogs chas 'jigs med tshal dang 'phags pa dang /</l>
+  <l>bdud rtsi rnams la dpal zhes rab tu grags/</l>
+  </lg>
+  <p xml:id="KkT1.0.1-10" corresp="#Kk1.0.1-10">
+      /zhes so/ /yang na/ gang zhig ngag gi rang bzhin thams cad shes pa'i mtshan nyid ni rang don phun sum tshogs pa dang/ gang zhig de'i rgyu can sde tshan gsum gyi rgyu ni gzhan gyi don phun sum tshogs <lb n="6"/>pa ste de gnyis ni dpal lo/ /rang dang gzhan gyi don phun sum tshogs pa dang bsod nams dang ye shes kyi tshogs la 'bad pas thar pa thob pa ni bdud rtsi'o/ /zhes so/ <metamark>༈</metamark>
+</p>
+</body></text></TEI>

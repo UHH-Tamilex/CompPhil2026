@@ -92,7 +92,7 @@
   <text synch="#U3" corresp="#P1" xml:lang="ta">
     <body>
     <pb facs="5" n="[0]r"/>
-      <lg>
+      <lg xml:id="Tiv-kappu3">
         <l><lb/>tantimukat tentai cataṅkaip patampōṟṟic</l>
         <l>cintai viḷakkān tivākarattil <space/> vanta</l>
         <l><lb/>tokutiyoru paṉṉiraṇṭun tōrā maṉērē</l>
