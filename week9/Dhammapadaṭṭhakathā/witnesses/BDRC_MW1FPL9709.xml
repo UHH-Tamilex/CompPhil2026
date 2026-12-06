@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="tei-to-html.xsl" ?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <script xmlns="http://www.w3.org/1999/xhtml" src="../lib/js/xslt-polyfill.min.js"></script>
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>BDRC MW1FPL9709</title>
+            
+         <editor role="transcriber"><persName>Charles Li</persName><orgName>Universität Hamburg</orgName></editor></titleStmt>
+         <publicationStmt>
+            <publisher>Universität Hamburg</publisher>
+            <date>2026</date>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <repository>
+                     <orgName>Buddhist Digital Resource Center</orgName>
+                  </repository>
+                  <idno type="shelfmark">MW1FPL9709</idno>
+                  <idno type="alternate"/>
+               <idno type="URI">https://library.bdrc.io/show/bdr:MW1FPL9709</idno></msIdentifier>
+               <msContents class="#STM">
+                  <summary><p>This manuscript contains the complete text of the commentary, attributed to <persName xml:lang="pi">Buddhaghosa</persName>, to the <title xml:lang="pi">Dhammapada</title>.</p>
+<p>The digital images are hosted by the BDRC, digitized by the Fragile Palm Leaves Foundation with support of the Kyentse Foundation.</p></summary>
+                  
+               <msItem xml:id="BDR3" defective="false"><title xml:lang="pi">Dhammapadaṭṭhakathā</title><author xml:lang="pi">Buddhaghosa</author><textLang mainLang="pli"/><rubric xml:lang="pi"><pb n="1r" facs="4"/>
+<lb n="1"/>namo tassa bhagavato arahato sammāsambuddhassa ||</rubric><incipit xml:lang="pi"><pb n="1r" facs="4"/>
+<lb n="1"/><gap reason="ellipsis"/>mahāmohatamonaddhe || lo<lb/>ke lokantadasanā ||</incipit></msItem></msContents>
+               <physDesc>
+                  
+                  
+                  
+                  
+                  
+               <objectDesc form="pothi" rend="manuscript">
+                     <supportDesc material="palm-leaf">
+                        
+                        
+                        
+                        
+                        
+                     <support>
+                           
+                        </support><extent>
+                           <measure unit="folio" quantity="320"/>
+                           <dimensions type="object" unit="mm">
+                              
+                              
+                           </dimensions>
+                           <dimensions type="leaf" unit="mm">
+                              
+                              
+                           </dimensions>
+                           <dimensions type="written" unit="mm">
+                              
+                              
+                           </dimensions>
+                        </extent></supportDesc>
+                     <layoutDesc>
+                        <layout writtenLines="9"/>
+                     </layoutDesc>
+                  </objectDesc><handDesc><handNote scope="sole" script="burmese" medium="black incised soot"/></handDesc><additions>
+                  </additions><bindingDesc>
+                     <binding>
+                        
+                        <decoNote type="stringhole">
+                           <measure unit="stringhole" quantity="2"/>
+                        </decoNote>
+                    </binding>
+                  </bindingDesc></physDesc>
+               <history>
+                  
+                  
+                  
+               <origin>
+                     <origDate calendar="gregorian"/>
+                     
+                  </origin></history>
+               <additional>
+                  <listBibl>
+                     
+                  </listBibl>
+               </additional>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc><p>IAST transliteration.</p></encodingDesc>
+   <revisionDesc/></teiHeader>
+   <facsimile>
+   <graphic url="https://iiifpres.bdrc.io/vo:bdr:I1FPL9709/manifest"/></facsimile>
+<text corresp="#BDR3" xml:lang="pi"><body>
+  <p xml:id="DhPA-namaskara">
+    <pb n="1r" facs="5"/>
+    <lb/>namo tassa bhagavato arahato sammāsambuddhassa ||
+  </p>
+  <lg xml:id="DhPA-mangala1">
+    <l>mahāmohatamonaddhe lo<lb/>ke lokantadasanā ||</l>
+    <l>yena saddhammapajjoto || jalito jalitiddhinā ||</l>
+  </lg>
+  <lg xml:id="DhPA-mangala2">
+    <l>|| tassa pāde nama<lb/>ssitvā || sambuddhassa <unclear>si</unclear>rīmato</l>
+    <l>saddhammañ cassa pūjetvā || katvā saṃghassa cañjaliṃ ||</l>
+  </lg>
+  <lg xml:id="DhPA-mangala3">
+    <l>|| taṃ taṃ <lb/>karaṇam āgamme || dhammādhammesu kovido ||</l>
+    <l>sampannasaddhammapādo || sa<sic>ttā</sic> dhamme padaṃ subhaṃ ||</l>
+  </lg>
+  <lg xml:id="DhPA-mangala4">
+    <l>|| de<lb/>sesi karuṇāve<subst>g<del>e</del><add rend="implied">a</add></subst> || samussāhitamānaso ||</l>
+    <l>yaṃ ve devamanūssānaṃ || pītipāmojjavaḍḍha<lb/>naṃ ||</l>
+  </lg>
+  <lg xml:id="DhPA-mangala5">
+    <l>|| paramparābhatā tassa || nipuṇā atthavaṇṇanā ||</l>
+    <l>yā tampapaṇṇidīpamhi || dīpabhāsāya saṇṭhi<lb/>tā ||</l>
+  </lg>
+  <lg xml:id="DhPA-mangala6">
+  <l>|| na sādhayati sesānaṃ || sattāpaṃ hitasampadaṃ ||</l>
+  <l>appeva nāma sādheyya || sabbalo<lb/>kassa sā hitaṃ ||</l>
+  </lg>
+  <lg xml:id="DhPA-mangala7">
+    <l>iti āsisamā<sic>ne</sic>na || dantena samacāri<sic>nā</sic> ||</l>
+    <l>kumārakassapenāhaṃ || <lb/>there<sic>na</sic> thiracetasā  ||</l>
+  </lg>
+  <lg xml:id="DhPA-mangala8">
+    <l>|| sa<unclear>ddha</unclear>mmaṭhitikāmena || sakkaccaṃ abhiyācito ||</l>
+    <l>taṃ bhāsaṃ a<lb/>tivitthāraṃ || kathañ ca vacanakkamaṃ ||</l>
+  </lg>
+  <lg xml:id="DhPA-mangala9">
+    <l>|| pahāyāropayitvāna || tantibhāsaṃ manorammaṃ ||</l>
+    <l>|| gāthā<lb/>naṃ byañja<sic>na</sic>padaṃ || yaṃ tattha na vibhāvitaṃ ||</l>
+  </lg>
+  <lg xml:id="DhPA-mangala10">
+    <l>kevalan taṃ vibhāvitvā || sesan tam eva atthato  ||</l>
+    <l>|| <pb n="1v" facs="5"/><lb/>bhāsantarena bhāsissaṃ || bhāvahanto vibhāvinaṃ ||</l>
+    <l>ma<sic>na</sic>so pitipāmojjaṃ || atthadhammopani<lb/>ssitanti ||</l>
+  </lg>
+  <lg xml:id="DhPA1.1">
+    <l>|| manopubbaṅgamādhammo || manoseṭṭhā manomayā ||</l>
+    <l>manasā ce paduṭhena || bhāsati <lb/>vā karoti vā ||</l>
+    <l>tato naṃ dukkham anveti cakkaṃ va vahato padan ti ||</l>
+  </lg>to
+  <p xml:id="DhPA1.1-1">ayaṃ dhammadesanā kattha<lb/> bhāsitāti || sāvvatthiyaṃ || kaṃ ārabbhāti cakkhupālatheraṃ ||</p>
+  <p xml:id="DhPA1.1-2">sāvatthiyaṃ kira mahāsu<lb/>maṇo nāma seṭṭhi kuṭumpiko ahosi || so aḍḍho mahaddhano || mahābhogo || a<lb/>puttako || so ekadivasaṃ nhānatitthaṃ gantvā āgacchanto antarāmagge sampannamahalakapatta<lb/>sākhaṃ ekaṃ vanappati disvā ayaṃ mahesakkhāya devatāya parippatito bhavissati <lb/>ti || tassa heṭhābhāgaṃ sodhāpetvā pāpākāraparikkhepaṃ kārāpetvā vālukaṃ o<lb/>kirāpetvā gandhamālādīni || pūjetvā dhajapa<unclear>ku</unclear>kaṃ ussāpetvā taṃ vanappati a<unclear>laṅka</unclear>ri<lb/>tvā añjalīṃ paggayha padakkhiṇaṃ katvā puttaṃ vā dhītaraṃ vā celaseyyaṃ tumhākaṃ mahāsakkā<lb/>raṃ karissāmīti pattanaṃ katvā pakkāmi ||</p>
+</body></text></TEI>

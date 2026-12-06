@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="tei-to-html.xsl" ?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <script xmlns="http://www.w3.org/1999/xhtml" src="../lib/js/xslt-polyfill.min.js"></script>
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>McGill Indic 140</title>
+            
+         <editor role="transcriber"><persName>Charles Li</persName><orgName>Universität Hamburg</orgName></editor></titleStmt>
+         <publicationStmt>
+            <publisher>Universität Hamburg</publisher>
+            <date>2026</date>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <repository>
+                     <orgName>McGill University</orgName>
+                  </repository>
+                  <idno type="shelfmark">Indic 140</idno>
+                  <idno type="alternate"><idno>M 28</idno></idno>
+               <idno type="URI">https://archive.org/details/McGillLibrary-rbsc_ms-indic140-34123</idno></msIdentifier>
+               <msContents class="#STM">
+                  <summary><p>This manuscript contains the complete text of the commentary, attributed to <persName xml:lang="pi">Buddhaghosa</persName>, to the <title xml:lang="pi">Dhammapada</title>. It includes a table of contents at the end.</p>
+<p>Some manuscript images have been presented upside down.</p></summary>
+                  
+               <msItem xml:id="M140" defective="false"><title xml:lang="pi">Dhammapadaṭṭhakathā</title><author xml:lang="pi">Buddhaghosa</author><textLang mainLang="pli"/><rubric xml:lang="pi"><pb n="1v" facs="4"/>
+<lb n="1"/>namo tassa bhagavato arahato sammāsambuddhassa ෴</rubric><incipit xml:lang="pi"><pb n="1v" facs="4"/>
+<lb n="1"/><gap reason="ellipsis"/>mahāmohatamonaddho loke lokantadassinā</incipit></msItem></msContents>
+               <physDesc>
+                  
+                  
+                  
+                  
+                  
+               <objectDesc form="pothi" rend="manuscript">
+                     <supportDesc material="palm-leaf">
+                        
+                        
+                        
+                        
+                        
+                     <support>
+                           
+                        </support><extent>
+                           <measure unit="folio" quantity="305"/>
+                           <dimensions type="object" unit="mm">
+                              
+                              
+                           </dimensions>
+                           <dimensions type="leaf" unit="mm">
+                              <width quantity="215"/>
+                              <height quantity="25"/>
+                           </dimensions>
+                           <dimensions type="written" unit="mm">
+                              
+                              
+                           </dimensions>
+                        </extent></supportDesc>
+                     <layoutDesc>
+                        <layout writtenLines="10"/>
+                     </layoutDesc>
+                  </objectDesc><handDesc><handNote scope="sole" script="sinhala"/></handDesc><additions>
+                  <desc type="blessing" subtype="beginning marginal left">On <locus facs="4">1v</locus>, <q xml:lang="sa">svasti siddham</q> written across three lines, with the final <q xml:lang="sa">m</q> in the middle next to the folio number 1 (<q xml:lang="sa">ka</q>).</desc></additions><bindingDesc>
+                     <binding>
+                        <p>Wood covers.</p>
+                        <decoNote type="stringhole">
+                           <measure unit="stringhole" quantity="2"/>
+                        </decoNote>
+                    </binding>
+                  </bindingDesc></physDesc>
+               <history>
+                  
+                  
+                  
+               <origin>
+                     <origDate calendar="gregorian"/>
+                     
+                  <origPlace>Sri Lanka</origPlace></origin></history>
+               <additional>
+                  <listBibl>
+                     
+                  </listBibl>
+               </additional>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc><p>IAST transliteration.</p></encodingDesc>
+      
+   <revisionDesc/></teiHeader>
+   <facsimile>
+    <graphic url="https://iiif.archive.org/iiif/McGillLibrary-rbsc_ms-indic140-34123/manifest.json"/></facsimile>
+<text corresp="#M140" xml:lang="pi"><body>
+  <p xml:id="DhPA-namaskara">
+    <pb n="1v" facs="4"/>
+    <lb/>namo tassa bhagavato arahato sammāsambuddhassa ෴
+  </p>
+  <lg xml:id="DhPA-mangala1">
+    <l>mahāmohatamonaddho loke lokantadassinā</l>
+    <l>ye<lb/>na saddhammapajjoto jalito jalitiddhinā ෴</l>
+  </lg>
+  <lg xml:id="DhPA-mangala2">
+    <l>tassa pāde namassitvā sambuddhassa sirimato</l>
+    <l>saddhammañ cassa pūjetvā <lb/>katvā saṃghassa cañjaliṃ ෴</l>
+  </lg>
+  <lg xml:id="DhPA-mangala3">
+    <l>taṃ taṃ kāraṇam āgamma dhammādhammesu kovido</l>
+    <l>sampannasaddhammapado satthā dhammapadaṃ <lb/>subhaṃ ෴</l>
+  </lg>
+  <lg xml:id="DhPA-mangala4">
+    <l>desesi karu<sic>nā</sic>vegasamussāhitamānaso</l>
+    <l>yaṃ ve devamanussānaṃ pītipāmojjavaḍḍhanaṃ ෴</l>
+  </lg>
+  <lg xml:id="DhPA-mangala5">
+    <l><lb/>paramparābhatā tassa nipuṇā atthavaṇṇa<sic>ṇā</sic></l>
+    <l>yā tambapaṇṇidīpamhi dīpabhāsāya saṇṭhitā  ෴</l>
+  </lg>
+  <lg xml:id="DhPA-mangala6">
+  <l>na sādhayati sesānaṃ <lb/>sattānaṃ hitasampadaṃ</l>
+  <l>appeva nāma sādheyya sabbalokassa sā hitaṃ  ෴</l>
+  </lg>
+  <lg xml:id="DhPA-mangala7">
+    <l>iti āsiṃsamānena dantena samacāri<lb/>nā</l>
+    <l>kumārakassapenāhaṃ thereṇa thiracetasā</l>
+  </lg>
+  <lg xml:id="DhPA-mangala8">
+    <l>saddhammaṭṭhitikāmena sakkaccaṃ abhiyācito ෴</l>
+    <l>taṃ bhāsaṃ a<lb/>tivitthāraṃ gatañ ca vacanakkamaṃ</l>
+  </lg>
+  <lg xml:id="DhPA-mangala9">
+    <l>pahāyate payitvāna tantibhāsaṃ manoramaṃ  ෴</l>
+    <l>gāthānaṃ byañjanapadaṃ yaṃ <lb/>tattha <del>va</del> na vibhāvitaṃ</l>
+  </lg>
+  <lg xml:id="DhPA-mangala10">
+    <l>kevalaṃ taṃ vibhāvetvā tesaṃ tam eva atthato</l>
+    <l>bhāsantarena bhāsissaṃ āvahanto <lb/>vibhāvinaṃ</l>
+    <l>manaso pitipāmojjaṃ atthadhammūpanissitanti ෴ ෴</l>
+  </lg>
+  <lg xml:id="DhPA1.1">
+    <l>manopubbaṃgamādhammā manose<pb n="2r" facs="5"/><lb/>ṭṭhā manomayā</l>
+    <l>ma<sic>ṇa</sic>sā ce paduṭṭhena bhāsati vā karoti vā</l>
+    <l>tato naṃ dukkham anveti cakkaṃ va vahato padan ti ෴</l>
+  </lg>
+  <p xml:id="DhPA1.1-1">ayaṃ dhammadesanaṃ kattha bhāsitāti sāvatthiyaṃ kaṃ ārabbhāti cakkhupālattheraṃ ෴</p>
+  <p xml:id="DhPA1.1-2">sāvatthiyaṃ kira mahāsuvaṇṇo nāma kuṭumbiko ahosi aḍḍho mahaddhano mahābhogo aputta<lb/>ko so ekadivasaṃ nhānatitthaṃ gantvā nhātvā āgacchanto antarāmagge sampannaṃ sākhaṃ ekaṃ vanaspatiṃ disvā ayaṃ mahesakkhāya devatāya adhiggahīto bhavissatīti tassa heṭṭhābhāgaṃ sodhāpetvā pākāraparikkhepaṃ kārāpetvā vālikaṃ okirāpetvā dhajapatākaṃ ussāpetvā vanaspatiṃ alaṃkaritvā <lb/>puttaṃ vā dhītaraṃ vā labhitvā tumhākaṃ mahāsakkāraṃ karissāmi ti patthanaṃ katvā pakkāmi</p>
+</body></text></TEI>

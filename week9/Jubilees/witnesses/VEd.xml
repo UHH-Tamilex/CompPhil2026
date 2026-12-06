@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="tei-to-html.xsl" ?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <script src="../lib/js/xslt-polyfill.min.js" xmlns="http://www.w3.org/1999/xhtml"></script>
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>The Book of Jubilees: A Critical Text</title>
+            
+         <editor role="transcriber"><persName>Charles Li</persName><orgName>Universität Hamburg</orgName></editor></titleStmt>
+         <publicationStmt>
+            <publisher>Tamilex</publisher>
+            <date>2026</date>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <repository>
+                     <orgName>Staats- und Universitätsbibliothek Hamburg Carl von Ossietzky</orgName>
+                  </repository>
+                  <idno type="shelfmark">9: M:CSCO 510/21902</idno>
+                  <idno type="alternate"/>
+               </msIdentifier>
+               <msContents class="#STM">
+                  <summary>Edition of the Book of Jubilees by James C. Vanderkam.</summary>
+                  
+               <msItem xml:id="VEd" defective="false"><title xml:lang="gez">መጽሐፈ ኩፋሌ</title><textLang mainLang="gez"/></msItem></msContents>
+               <physDesc>
+                  
+                  
+                  
+                  
+                  
+               <objectDesc form="codex" rend="movable-type">
+                     <supportDesc material="paper">
+                        
+                        
+                        
+                        
+                        
+                     <support>
+                           
+                        </support><extent>
+                           <measure unit="page" quantity="317">I-XVII, 1-300.</measure>
+                           <dimensions type="object" unit="mm">
+                              
+                              
+                           </dimensions>
+                           <dimensions type="leaf" unit="mm">
+                              
+                              
+                           </dimensions>
+                           <dimensions type="written" unit="mm">
+                              
+                              
+                           </dimensions>
+                        </extent></supportDesc>
+                     <layoutDesc>
+                        
+                     </layoutDesc>
+                  </objectDesc><handDesc/><typeDesc><typeNote scope="sole" script="ge'ez" medium="ink black"/></typeDesc><additions>
+                  </additions><bindingDesc>
+                     <binding>
+                        <p>Hardcover.</p>
+                        <decoNote type="stringhole">
+                           <measure unit="stringhole"/>
+                        </decoNote>
+                    </binding>
+                  </bindingDesc></physDesc>
+               <history>
+                  
+                  
+                  
+               <origin>
+                     <origDate calendar="gregorian"/>
+                     
+                  </origin></history>
+               <additional>
+                  <listBibl>
+                     
+                  <bibl>Vanderkam, James C. 1989. <title>The Book of Jubilees: A Critical Text.</title> Lovanii: Aedibus E. Peeters.</bibl></listBibl>
+               </additional>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc><p>Ge'ez script.</p></encodingDesc>
+      
+   <revisionDesc/></teiHeader>
+   <facsimile>
+   <graphic facs="15"/></facsimile>
+<text corresp="#VEd" xml:lang="gez"><body>
+  <pb n="1"/>
+  <head><lb/>መጽሐፈ፡ ኩፋሌ</head>
+  <p xml:id="Jub0">
+    <lb/><app><lem>ዝንቱ</lem><rdg wit="#m9"><gap reason="illegible"/></rdg><rdg wit="#m47"><gap reason="lost"/>ንቱ</rdg></app>፡ <app><lem>ነገረ</lem><rdg wit="#m38"><add>ነገረ</add></rdg></app>፡ <app><lem>ኩፋሌ</lem><rdg wit="#m38">ኩፋሌ<add>ዘ</add></rdg><rdg wit="#m58">ኩፋሌዘ</rdg></app>፡ <app><lem>መዋዕላተ፡ ሕግ</lem><rdg wit="#m9">መዋዕላ፡ ለሕግ</rdg><rdg wit="#m21 #m35 #m47">መዋዕላት፡ ለሕግ</rdg><rdg wit="#m12 #m63">መዋዕል፡ ለሕግ</rdg></app>፡ ወ<app><lem>ለስምዕ</lem><rdg wit="#m39 #m44 #m48">ስምዕ</rdg><rdg wit="#m38 #m42"><add>ለ</add>ስምዕ</rdg><rdg wit="#m35">ለስምዕወ</rdg></app>፡ ለ<app><lem>ግብረ</lem><rdg wit="#m17 #m20 #m35 #m38 #m39 #m42 #m47 #m48 #m58 #m63">ግብራተ</rdg><rdg wit="#m44">ግብሬተ</rdg></app>፡
+    <lb/><app><lem>ዓመታት</lem><rdg wit="#m9">ዓመት</rdg></app>፡ <app><lem>ለ</lem><rdg wit="#m12 #m21 #m42">በ</rdg><rdg wit="#m63">ወዘ</rdg></app><app><lem>ተሳብዖቶሙ</lem><rdg wit="#m20 #m25 #m35">ትስብዕቶሙ</rdg></app>፡ <app><lem>ለ</lem><rdg wit="#m17">በ</rdg></app>ኢዮቤልውሳቲሆሙ፡ <app><lem>ውስተ</lem><rdg wit="#m17">ወውስተ</rdg></app>፡ ኵሉ፡
+    <lb/>ዓመታተ፡ ዓለም፡ በከመ፡ <app><lem>ተናገሮ</lem><rdg wit="#m9">ተነግረ</rdg><rdg wit="#m17">ተናገሮአግዚእ</rdg><rdg wit="#m20 #m21 #m38">ተናገሮአግዚእብሒር</rdg></app>፡ <app><lem>እሙሲ፡ በደብረ፡</lem><rdg wit="#m47"/></app> ሲና፡ አመ፡
+    <lb/>ዐርገ፡ ይንሣእ፡ <app><lem>ጽላተ</lem><rdg wit="#m12"><gap reason="illegible"/>ጽላተ</rdg></app>፡ <app><lem>እብን</lem><rdg wit="#m12">ዘ</rdg><rdg wit="#m17 #m38 #m39 #m44 #m48 #m58 #m63">እብንዘ</rdg><rdg wit="#m35 #m42">እብን<add>ዘ</add></rdg></app>፡ ሕግ፡ <app><lem>ወትእዛዝ</lem><rdg wit="#m12 #m38 #m58">ዘወትእዛዝ</rdg><rdg wit="#m20 #m21">ትእዛዘ</rdg></app>፡ በቃለ፡
+    <lb/>እግዚአብሔር፡ በከመ፡ <app><lem>ይቤሎ</lem><rdg wit="#m9">ይቤለ</rdg><rdg wit="#m58">ይቤሎለሙሲ</rdg></app>፡ <app><lem>ይዕርግ</lem><rdg wit="#m12 #m21 #m38 #m39 #m42 #m48 #m58">ዕርግ</rdg></app>፡ ውስተ፡ ርእሰ፡ ደብር።
+  </p>
+    </body></text></TEI>

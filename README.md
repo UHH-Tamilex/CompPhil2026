@@ -231,7 +231,7 @@ Thompson, Julie D. et al. 1994. "CLUSTAL W: improving the sensitivity of progres
 
 Wang Lusheng & Jiang Tao. 1994. "On the complexity of multiple sequence alignment." *Journal of Computational Biology* 1(4): 337–348. 
 
-## Week 9 | 7 December | Comparing texts: critical apparatus
+## Week 9 | 7 December | The critical apparatus
 
 Once our witnesses are collated, we can finally create a critical apparatus for our text edition. This session will introduce Saktumiva, a tool for creating digital editions, based on diplomatic manuscript transcriptions and using the algorithms discussed in the previous sessions. In the course of the previous weeks, if you have prepared manuscript transcriptions, this week, you can set up a Saktumiva project and collate them to produce a critical apparatus. We will also briefly touch on version control using git and putting your edition online using GitHub.
 
@@ -241,11 +241,19 @@ Once our witnesses are collated, we can finally create a critical apparatus for 
 
 ### Bibliography
 
+Fanelli, Daniele. 2017. "Is science really facing a reproducibility crisis, and do we need to?" _Proceedings of the National Academy of Sciences_ 115(11): 2628–2631. [doi:10.1073/pnas.1708272114](https://doi.org/10.1073/pnas.1708272114https://doi.org/10.1073/pnas.1708272114)
+
 Giannouli, Antonia. 2015. "Critical editions and the complementary apparatuses to a critial apparatus." *COMSt Bulletin* 1(1): 21–28. [www.aai.uni-hamburg.de/en/comst/pdf/bulletin1/pp21-28.pdf](https://www.aai.uni-hamburg.de/en/comst/pdf/bulletin1/pp21-28.pdf)
+
+Ioannidis, John P. A. 2005. "Why Most Published Research Findings Are False." _PLOS Medicine_ 19(8P: e1004085. Corrected 2022. [doi:10.1371/journal.pmed.1004085](https://doi.org/10.1371/journal.pmed.1004085)
+
+Li, Charles. 2022. "'Akālaka': A lexical phantom in Buddhist Hybrid Sanskrit." Shidnij svit 4: 203–210. [doi:10.15407/orientw2022.04.203](https://doi.org/10.15407/orientw2022.04.203)
 
 Ponuthorai, Prem Kumar & Jon Loeliger. 2022. *Version Control with Git.* Third edition. Sebastopol, CA: O'Reilly.
 
 Sandve, Geir Kjetil et al. 2013. "Ten Simple Rules for Reproducible Computational Research." *PLoS Computational Biology* 9(10): e1003285.  [doi:10.1371/journal.pcbi.1003285](https://doi.org/10.1371/journal.pcbi.1003285)
+
+Serra-Garcia, Marta & Uri Gneezy. 2021. "Nonreplicable publications are cited more than replicable ones." _Science Advances_ 7(21): eabd1705. [doi:10.1126/sciadv.abd1705](https://doi.org/10.1126/sciadv.abd1705)
 
 ## Week 10 | 14 December | Visual design
 
@@ -265,8 +273,11 @@ Inoue, Yuta et al. 2026. "Four-Coloring Planar Graphs in Linear Time." _arXiv._ 
 
 Kangas, Brian D. 2012. "Not Waving but Drowning: A Review of Tufte's *The Cognitive Style of Powerpoint.*" *International Journal of Teaching and Learning in Higher Education* 24(3): 412–423. [files.eric.ed.gov/fulltext/EJ1000695.pdf](https://files.eric.ed.gov/fulltext/EJ1000695.pdf)
 
-Tufte, Edward R. 2007. *The Visual Display of Quantitative Information.* Second edition. Cheshire, CT: Graphics Press.
+Koponen, Kuuso & Jonatan Hildén. 2019. "Visual variables sheet." In _Data visualization handbook._ Espoo: Aalto University. [www.datavizhandbook.info](https://www.datavizhandbook.info/)
 
+Morris, Errol. 2012. "Hear, All Ye People; Hearken, O Earth (Part 1)." _The New York Times._ August 8. [archive.nytimes.com/opinionator.blogs.nytimes.com/2012/08/08/hear-all-ye-people-hearken-o-earth/](https://archive.nytimes.com/opinionator.blogs.nytimes.com/2012/08/08/hear-all-ye-people-hearken-o-earth/)
+
+Tufte, Edward R. 2007. *The Visual Display of Quantitative Information.* Second edition. Cheshire, CT: Graphics Press.
 
 ## Week 11 | 4 January | Text transmission & evolution
 

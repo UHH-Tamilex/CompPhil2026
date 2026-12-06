@@ -22,9 +22,9 @@
                   <idno type="alternate"/>
                <idno type="URI">https://archivesetmanuscrits.bnf.fr/ark:/12148/cc105487s</idno></msIdentifier>
                <msContents class="#STM">
-                  <summary>Manuscript 9(F) in VEd.</summary>
-                  
-               <msItem xml:id="BnF51" defective="false"><title xml:lang="gez">መጽሐፈ ኩፋሌ</title><textLang mainLang="gez"/></msItem></msContents>
+                <summary>Manuscript 12(ā) in VEd.</summary>
+            <msItem xml:id="BnF51" defective="false"><title xml:lang="gez">መጽሐፈ ኩፋሌ</title><textLang mainLang="gez"/></msItem>
+                </msContents>
                <physDesc>
                   
                   
