@@ -243,6 +243,8 @@ Once our witnesses are collated, we can finally create a critical apparatus for 
 
 Fanelli, Daniele. 2017. "Is science really facing a reproducibility crisis, and do we need to?" _Proceedings of the National Academy of Sciences_ 115(11): 2628–2631. [doi:10.1073/pnas.1708272114](https://doi.org/10.1073/pnas.1708272114https://doi.org/10.1073/pnas.1708272114)
 
+Gengler, Olivier. 2020. "Michael Fourmont and His Forgeries." In Michel, Cécile, ed., _Fakes and Forgeries of Written Artefacts from Ancient Mesopotamia to Modern China._ Berlin: De Gruyter. [doi:10.1515/9783110714333](https://doi.org/10.1515/9783110714333)
+
 Giannouli, Antonia. 2015. "Critical editions and the complementary apparatuses to a critial apparatus." *COMSt Bulletin* 1(1): 21–28. [www.aai.uni-hamburg.de/en/comst/pdf/bulletin1/pp21-28.pdf](https://www.aai.uni-hamburg.de/en/comst/pdf/bulletin1/pp21-28.pdf)
 
 Ioannidis, John P. A. 2005. "Why Most Published Research Findings Are False." _PLOS Medicine_ 19(8P: e1004085. Corrected 2022. [doi:10.1371/journal.pmed.1004085](https://doi.org/10.1371/journal.pmed.1004085)
@@ -250,6 +252,8 @@ Ioannidis, John P. A. 2005. "Why Most Published Research Findings Are False." _P
 Li, Charles. 2022. "'Akālaka': A lexical phantom in Buddhist Hybrid Sanskrit." Shidnij svit 4: 203–210. [doi:10.15407/orientw2022.04.203](https://doi.org/10.15407/orientw2022.04.203)
 
 Ponuthorai, Prem Kumar & Jon Loeliger. 2022. *Version Control with Git.* Third edition. Sebastopol, CA: O'Reilly.
+
+Rocher, Ludo. 1984. _Ezourvedam: A French Veda of the Eighteenth Century._ Amsterdam: John Benjamins.
 
 Sandve, Geir Kjetil et al. 2013. "Ten Simple Rules for Reproducible Computational Research." *PLoS Computational Biology* 9(10): e1003285.  [doi:10.1371/journal.pcbi.1003285](https://doi.org/10.1371/journal.pcbi.1003285)
 
