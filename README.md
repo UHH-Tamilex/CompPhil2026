@@ -251,6 +251,8 @@ Ioannidis, John P. A. 2005. "Why Most Published Research Findings Are False." _P
 
 Li, Charles. 2022. "'Akālaka': A lexical phantom in Buddhist Hybrid Sanskrit." Shidnij svit 4: 203–210. [doi:10.15407/orientw2022.04.203](https://doi.org/10.15407/orientw2022.04.203)
 
+Miyakawa, Tsuyoshi. 2020. "No raw data, no science: another possible source of the reproducibility crisis." _Molecular Brain_ 13(24). [doi:10.1186/s13041-020-0552-2](https://doi.org/10.1186/s13041-020-0552-2)
+
 Ponuthorai, Prem Kumar & Jon Loeliger. 2022. *Version Control with Git.* Third edition. Sebastopol, CA: O'Reilly.
 
 Rocher, Ludo. 1984. _Ezourvedam: A French Veda of the Eighteenth Century._ Amsterdam: John Benjamins.
