@@ -271,9 +271,17 @@ Visual diagrams, like a critical apparatus, represent the end result of a long p
 
 ### Bibliography
 
+Bateman, Scott, et al. "Useful Junk? The Effect of Visual Embellishment on Comprehension and Memorability of Charts." _CHI 2010,_ April 10–15, Atlanta, Georgia. [sites.stat.columbia.edu/gelman/communication/Bateman2010.pdf](https://sites.stat.columbia.edu/gelman/communication/Bateman2010.pdf)
+
+Beattie, Vivien & Michael John Jones. 1992. "The Use and Abuse of Graphs in Annual Reports: Theoretical Framework and Empirical Study." _Accounting and Business Research_ 22(88): 291–303. [doi:10.1080/00014788.1992.9729446](https://doi.org/10.1080/00014788.1992.9729446)
+
+Bernhard, Jenny & Nathaniel Vaughn Kelso. 2007. "Color Design for the Color Vision Impaired." _Cartographic Perspectives_ 58: 61–67. [doi:10.14714/CP58.270](https://doi.org/10.14714/CP58.270)
+
 Brewer, Cynthia. 2016. *Designing Better Maps.* Second edition. Redlands, CA: Esri Press.
 
 European Union. 2023. "Data Visualization Guide."  *European Data.* [data.europa.eu/apps/data-visualisation-guide](https://data.europa.eu/apps/data-visualisation-guide/)
+
+Galiano, Anna Rita, et al. 2023. "Luciole, a new font for people with low vision." _Acta Psychologica_ 236: 103926. [doi:10.1016/j.actpsy.2023.103926](https://doi.org/10.1016/j.actpsy.2023.103926)
 
 Inoue, Yuta et al. 2026. "Four-Coloring Planar Graphs in Linear Time." _arXiv._ [arXiv:2610.39753](https://arxiv.org/abs/2610.39753)
 
@@ -281,7 +289,11 @@ Kangas, Brian D. 2012. "Not Waving but Drowning: A Review of Tufte's *The Cognit
 
 Koponen, Kuuso & Jonatan Hildén. 2019. "Visual variables sheet." In _Data visualization handbook._ Espoo: Aalto University. [www.datavizhandbook.info](https://www.datavizhandbook.info/)
 
+Lonsdale, Maria dos Santos. 2016. "Typographic features of text and their contribution to the legibility of academic reading materials: An empirical study." _Visible Language_ 50(1): 79–111. [journals.uc.edu/index.php/vl/article/view/5914](https://journals.uc.edu/index.php/vl/article/view/5914)
+
 Morris, Errol. 2012. "Hear, All Ye People; Hearken, O Earth (Part 1)." _The New York Times._ August 8. [archive.nytimes.com/opinionator.blogs.nytimes.com/2012/08/08/hear-all-ye-people-hearken-o-earth/](https://archive.nytimes.com/opinionator.blogs.nytimes.com/2012/08/08/hear-all-ye-people-hearken-o-earth/)
+
+Tufte, Edward R. 1997. *Visual Explanations: Images and Quantities, Evidence and Narrative.* Cheshire, CT: Graphics Press.
 
 Tufte, Edward R. 2007. *The Visual Display of Quantitative Information.* Second edition. Cheshire, CT: Graphics Press.
 
